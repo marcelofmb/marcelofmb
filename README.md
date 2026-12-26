@@ -9,6 +9,7 @@ Most of my time goes into lightweight defensive tooling, self-hosted Linux infra
 
 #### What I'm Building
 
+- **[LabWatch](https://github.com/marcelofmb/LabWatch)** — Self-hosted Next.js + SQLite security monitoring dashboard paired with a zero-dependency Python collector tracking SSH/UFW logs, Docker posture, and listening port drift.
 - **[Windows-Hardening-Drift-Auditor](https://github.com/marcelofmb/Windows-Hardening-Drift-Auditor)** — Read-only PowerShell collector + Python drift engine that snapshots Windows 11 security posture, catches regressions against a baseline, and builds offline HTML reports (portable `.exe` for air-gapped checks).
 - **[hytale-control](https://github.com/marcelofmb/hytale-control)** — Hardened Docker web panel for self-hosting a Hytale server on CasaOS. Runs non-root with `cap_drop: ALL`, no Docker socket mount, Argon2id auth, and a Tailscale sidecar locked down to `udp:5520` for shared friends.
 - **[HomeLAB](https://github.com/marcelofmb/HomeLAB)** — 3-node low-power lab (~23W idle) running Proxmox VE, Ubuntu Server, Docker, Suricata, and Grafana/Loki/Promtail for log analysis, network segmentation, and safe security testing.
